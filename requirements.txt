@@ -1,0 +1,9 @@
+streamlit
+google-generativeai
+langchain-community
+langchain-chroma
+langchain-huggingface
+pypdf
+sentence-transformers
+torch
+accelerate

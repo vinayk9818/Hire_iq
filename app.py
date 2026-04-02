@@ -17,8 +17,7 @@ st.set_page_config(
 )
 
 # --- GEMINI SETUP ---
-GOOGLE_API_KEY = st.secrets["GOOGLE_API_KEY"]
-genai.configure(api_key=GOOGLE_API_KEY)
+genai.configure(api_key=st.secrets["GOOGLE_API_KEY"])
 gemini = genai.GenerativeModel('gemini-2.0-flash')
 
 # --- SESSION STATE ---
